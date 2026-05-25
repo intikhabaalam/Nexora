@@ -76,7 +76,7 @@ export default function Login() {
       </div>
 
       {/* LEFT SIDE */}
-      <div className="relative hidden w-1/2 items-center justify-center overflow-hidden border-r border-white/10 lg:flex">
+     <div className="relative hidden w-1/2 items-center justify-center overflow-hidden border-r border-white/10 lg:flex pt-20">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
